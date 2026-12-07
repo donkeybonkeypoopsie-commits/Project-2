@@ -2,13 +2,11 @@
 
 # Simon Says – Arduino Memory Game
  
-**COMP 120 – Project 2**
- 
 **Group members:** Mary, Meescha, Lauryn, Kiara
  
 ## Project Overview
- 
-This is an electronic version of the memory game *Simon Says*, built with an Arduino Uno (virtually and physically). The game flashes a random sequence on two LEDs (Left and Right), and the player has to repeat the sequence  on two push buttons. Each time the player gets it right, the sequence grows by one step. A Piezo speaker is used to play an intro tune, a success sound, an error sound, and a game-over tune. The Serial Monitor shows each level, the LED sequence, and what was pressed, for debugging and extra feedback.
+
+This project is a spin on the traditional *Simon Says* memory game. It was built using an Arduino Uno and ran on the Arduino IDE that can be downloaded straight from their website. The game flashes a random pattern of two LED's in this case they are red and green, and the player has to repeat the sequence by pressing the respective buttons placed blow the LED on the breadboard. Every time the player gets the patten correct, the sequence increases by one light flash. A Piezo speaker is used to play a variety of sounds, each representing a different thing. For example an intro tune, a success sound, an error sound, and a game-over tune. The Serial Monitor shows each level, the LED sequence, and what was pressed, for debugging and extra feedback.
  
 ## Components
  
@@ -47,12 +45,12 @@ Tinkercad link: https://www.tinkercad.com/things/lPbpmAgqIfB/editel?returnTo=%2F
 ## How to Play
  
 1. Press either button to start the game
-2. The speaker plays a short intro tune.
-3. The game will show a sequence of lights. Each light stays on for 250 ms (a quarter second) with a matching tone. Level 1 has one light, Level 2 has two, and so on.
+2. The speaker plays a short intro tune signaling it is ready to start.
+3. The game will show a patten using the two LED's. Each light stays on for 250 ms (a quarter second) with a matching tone. Level 1 has one light, Level 2 has two, etc.
 4. Repeat the sequence with the buttons in the same order: Left button for the Left LED, Right button for the Right LED. The matching LED lights up, and a tone plays while you hold a button.
 5. You have 3 seconds for each press.
-6. If the whole sequence is correct, you hear a success sound. The game moves on to the next round with one more step added.
-7. The game ends if you:
+6. If the whole sequence is correct, you hear a success sound and the pattern will increase by one step.
+7. The game ends if you do any of the following:
    - press the wrong button (you hear an error buzz)
    - wait more than 3 seconds without pressing anything.
    In either case, a game-over tune plays, and the Serial Monitor shows how many levels you completed plus your best score this session.
