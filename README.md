@@ -57,17 +57,17 @@ Tinkercad link: https://www.tinkercad.com/things/lPbpmAgqIfB/editel?returnTo=%2F
 8. The LEDs start blinking again. Press a button to play another game.
 **Example:** If the sequence is `LLRLR`, press Left, Left, Right, Left, Right.
  
-## How to Run
+## How to Play The Game
  
-1. Build the circuit as shown above (or open the Tinkercad simulation).
-2. Open `SimonSays/SimonSays.ino` in the Arduino IDE.
-3. Connect the Arduino Uno over USB. Choose **Tools → Board → Arduino Uno** and the correct Port.
+1. Create the circuit as shown above using the Tinkercad schematic above. 
+2. Copy and paste the code in this GitHub `SimonSays/SimonSays.ino` in the Arduino IDE.
+3. Connect the Arduino Uno using a USB. Choose **Tools → Board → Arduino Uno** and the correct Port.
 4. Click **Upload**.
-5. Open **Tools → Serial Monitor** and set it to **9600 baud** to see the game output.
-6. Press either button to start playing.
+5. Open **Tools → Serial Monitor** and set it to **9600 baud** to see the game output. The serial monitor should be located at the top right corner of the Arduino IDE
+6. Press any button to start the game
 In Tinkercad, paste the code into the **Code → Text** editor, click **Start Simulation**, and open the **Serial Monitor** at the bottom of the code panel.
 
-## Sample Serial Monitor Output
+## Sample of the Output You Should See 
  
 ```text
 Press either button to start a new game.
@@ -92,7 +92,7 @@ Best this session: 2
 ```
 ## Program Design
 
-The code is split into small functions. Each function does one job:
+The code is split into small functions, each function doing a specific job.
 
 | Group | Functions | Purpose |
 |---|---|---|
