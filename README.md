@@ -109,3 +109,7 @@ Design choices:
 - **Named constants.** Every pin, game timing (250 ms light, 3 s timeout, 30 ms debounce, 800 ms level pause), and note frequency is a named constant at the top of the file.
 - **Real randomness.** The random generator is seeded with `micros()` when the player presses start, so every game gets a new sequence.
 - **Debouncing.** After a press is detected, the program waits 30 ms for the button to settle. It then waits for the button to be released and waits another 30 ms, so one press never counts twice.
+
+## Improvements 
+I think that next time we will add an extra resistor to tone down the sound of the piezo speaker. With the two that we implemented the speaker played a high pitch noise for each case. By adding an extra 110 ohm resistor it will lower the tone of the piezo.
+
